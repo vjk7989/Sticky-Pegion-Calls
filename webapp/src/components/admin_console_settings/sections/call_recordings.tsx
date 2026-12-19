@@ -80,7 +80,7 @@ export default function CallRecordingsSection(props: {settingsList: React.ReactN
                                     values={{
                                         featureLink: (text: React.ReactNode) => (
                                             <a
-                                                href='https://mattermost.com/pl/calls-deployment-recordings?utm_source=mattermost&utm_medium=in-product&utm_content=calls_recordings_feature_discovery'
+                                                href='https://github.com/vjk7989/Sticky-Pegion-Calls'
                                                 target='_blank'
                                                 rel='noreferrer'
                                             >
@@ -104,7 +104,7 @@ export default function CallRecordingsSection(props: {settingsList: React.ReactN
                                             b: (text: React.ReactNode) => <b>{text}</b>,
                                             linkEvaluation: (text: React.ReactNode) => (
                                                 <a
-                                                    href='https://mattermost.com/software-evaluation-agreement'
+                                                    href='https://github.com/vjk7989/Sticky-Pegion-Calls'
                                                     target='_blank'
                                                     rel='noreferrer'
                                                 >
@@ -113,7 +113,7 @@ export default function CallRecordingsSection(props: {settingsList: React.ReactN
                                             ),
                                             linkPrivacy: (text: React.ReactNode) => (
                                                 <a
-                                                    href='https://mattermost.com/privacy-policy/'
+                                                    href='https://github.com/vjk7989/Sticky-Pegion-Calls'
                                                     target='_blank'
                                                     rel='noreferrer'
                                                 >

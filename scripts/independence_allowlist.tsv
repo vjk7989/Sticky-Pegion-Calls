@@ -1,0 +1,5 @@
+# scope	path glob	rule	reason
+src	webapp/package.json	npm-git-dep	build-time git dependencies on public github.com/mattermost repos (calls-common pinned commit has no npm release; react-bootstrap, marked, dynamic-virtualized-list, mmjstool are forks); not contacted at runtime; to be vendored later
+src	webapp/package-lock.json	npm-git-dep	build-time git dependencies on public github.com/mattermost repos (calls-common pinned commit has no npm release; react-bootstrap, marked, dynamic-virtualized-list, mmjstool are forks); not contacted at runtime; to be vendored later
+src	standalone/package.json	npm-git-dep	build-time git dependencies on public github.com/mattermost repos (calls-common pinned commit has no npm release; react-bootstrap, marked, dynamic-virtualized-list, mmjstool are forks); not contacted at runtime; to be vendored later
+src	standalone/package-lock.json	npm-git-dep	build-time git dependencies on public github.com/mattermost repos (calls-common pinned commit has no npm release; react-bootstrap, marked, dynamic-virtualized-list, mmjstool are forks); not contacted at runtime; to be vendored later

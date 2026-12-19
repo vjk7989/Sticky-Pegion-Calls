@@ -63,7 +63,7 @@ export const PostTypeCloudTrialRequest = ({post}: Props) => {
                             <FormattedMessage defaultMessage='Upgrade now'/>
                         </PrimaryButton>
                         <StyledTertiaryButton
-                            onClick={() => window.open('https://mattermost.com/pricing-cloud')}
+                            onClick={() => window.open('https://github.com/vjk7989/Sticky-Pegion-Calls')}
                         >
                             <FormattedMessage defaultMessage='Learn more'/>
                         </StyledTertiaryButton>

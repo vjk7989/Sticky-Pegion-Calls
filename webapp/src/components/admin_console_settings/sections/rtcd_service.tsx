@@ -75,7 +75,7 @@ export default function RTCDServiceSection(props: {settingsList: React.ReactNode
                                     values={{
                                         featureLink: (text: React.ReactNode) => (
                                             <a
-                                                href='https://mattermost.com/pl/calls-deployment-the-rtcd-service?utm_source=mattermost&utm_medium=in-product&utm_content=calls_rtcd_feature_discovery'
+                                                href='https://github.com/vjk7989/Sticky-Pegion-Calls'
                                                 target='_blank'
                                                 rel='noreferrer'
                                             >
@@ -99,7 +99,7 @@ export default function RTCDServiceSection(props: {settingsList: React.ReactNode
                                             b: (text: React.ReactNode) => <b>{text}</b>,
                                             linkEvaluation: (text: React.ReactNode) => (
                                                 <a
-                                                    href='https://mattermost.com/software-evaluation-agreement'
+                                                    href='https://github.com/vjk7989/Sticky-Pegion-Calls'
                                                     target='_blank'
                                                     rel='noreferrer'
                                                 >
@@ -108,7 +108,7 @@ export default function RTCDServiceSection(props: {settingsList: React.ReactNode
                                             ),
                                             linkPrivacy: (text: React.ReactNode) => (
                                                 <a
-                                                    href='https://mattermost.com/privacy-policy/'
+                                                    href='https://github.com/vjk7989/Sticky-Pegion-Calls'
                                                     target='_blank'
                                                     rel='noreferrer'
                                                 >
