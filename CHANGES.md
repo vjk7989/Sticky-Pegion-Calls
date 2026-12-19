@@ -8,3 +8,4 @@ This is a fork of mattermost/mattermost-plugin-calls v1.12.7, licensed under AGP
 - Upstream `.github/workflows/*` are moved to `.github/workflows-upstream-disabled/` so no upstream CI runs; Sticky Pigeon adds its own workflow later.
 - Default ICE servers are empty; an admin must set STUN/TURN for users on other networks. User-visible mattermost.com links now point to this repository.
 - `scripts/check_independence.py` (with `scripts/independence_allowlist.tsv`) checks that shipped code does not call Mattermost services.
+- Calls are enabled in all channels by default; admins can still turn them off per channel or change this setting.

@@ -7,7 +7,7 @@ import {MessageDescriptor} from 'react-intl';
 export const CallsConfigDefault: CallsConfig = {
     ICEServers: [],
     ICEServersConfigs: [],
-    DefaultEnabled: false,
+    DefaultEnabled: true,
     MaxCallParticipants: 0,
     NeedsTURNCredentials: false,
     AllowScreenSharing: true,

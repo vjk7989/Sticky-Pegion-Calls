@@ -237,11 +237,11 @@ func TestGetClientConfig(t *testing.T) {
 	// defaults
 	require.Equal(t, model.NewPointer(true), clientCfg.AllowEnableCalls)
 	require.Equal(t, p.getConfiguration().AllowEnableCalls, clientCfg.AllowEnableCalls)
-	require.Equal(t, model.NewPointer(false), clientCfg.DefaultEnabled)
+	require.Equal(t, model.NewPointer(true), clientCfg.DefaultEnabled)
 	require.Equal(t, p.getConfiguration().DefaultEnabled, clientCfg.DefaultEnabled)
 
 	*p.configuration.AllowEnableCalls = false
-	*p.configuration.DefaultEnabled = true
+	*p.configuration.DefaultEnabled = false
 	clientCfg = p.getClientConfig(p.getConfiguration())
 	require.Equal(t, true, *clientCfg.AllowEnableCalls)
 	require.Equal(t, p.getConfiguration().DefaultEnabled, clientCfg.DefaultEnabled)

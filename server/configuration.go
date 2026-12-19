@@ -207,7 +207,7 @@ func (c *configuration) SetDefaults() {
 	c.AllowEnableCalls = model.NewPointer(true)
 
 	if c.DefaultEnabled == nil {
-		c.DefaultEnabled = model.NewPointer(false)
+		c.DefaultEnabled = model.NewPointer(true)
 	}
 	if c.MaxCallParticipants == nil {
 		c.MaxCallParticipants = model.NewPointer(0) // unlimited

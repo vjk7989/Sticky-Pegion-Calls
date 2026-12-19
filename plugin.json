@@ -30,6 +30,7 @@
         "settings": [
           {
             "key": "DefaultEnabled",
+            "default": true,
             "display_name": "Test mode",
             "type": "custom",
             "help_text": "When test mode is enabled, only system admins are able to start calls in channels. This allows testing to confirm calls are working as expected.",
